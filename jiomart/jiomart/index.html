@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jio Mart</title>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/splide.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="container-fluid">
+    <div class="row py-2 sticky-top" style="background-color: #0078AD">
+      <div class="col-sm-10 mx-auto">
+        <nav class="navbar navbar-expand-lg">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="img/Jiomart-logo-ds2.0.svg" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav mb-2 mb-lg-0">
+                <li class="nav-item ms-3">
+                  <a class="nav-link active h" aria-current="page" href="#"><i
+                      class="fa-solid fa-location-dot text-light fs-5 ps-3"></i><span
+                      class="text-light fw-bold ms-2 pe-2">Deliver to mumbai 400020</span></a>
+                </li>
+              </ul>
+              <i class="fa-solid fa-search text-light fs-4 ms-3"
+                style="background-color: #0C5273; padding: 8px 16px 5px 6px; border-radius: 25px 0px 0px 25px;"></i>
+              <form class="d-flex" role="search">
+                <input style="background-color: #0C5273 ; color: white; border: none; width: 480px; height: 37px; outline: none;"
+                  type="search" placeholder="Search JioMart" aria-label="Search">
+              </form>
+                <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                  <i class="fa-solid fa-bars text-light"
+                style="background-color: #0C5273; padding: 10px 15px 11px 10px; margin-left: -13px; border-radius: 0px 25px 25px 0px;"></i>
+                </button>
+              <i class="fa-solid fa-cart-shopping text-light fs-4 ms-5"></i>
+              <span class="h px-3 ms-2 py-2"><i class="fa-solid fa-user rounded-circle p-2" style="color: #0C5273; background-color: white;"></i>
+              <a href="signin.html" class="ms-3   fw-bold" style="text-decoration: none; color: white;">Sign in</a></span>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+<!-- Modal -->
+<div class="modal fade abh" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+        <h3 id="exampleModalLabel" class="my-3 fw-bold ms-3">Shopping List <span class="fs-5" style="margin-left: 240px;"> <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></span></h3>
+    
+        <p class="ms-3">Search multiple products by entering your shopping list <br>below.<br><br>
+        Enter Item List
+        </p>
+       <div style="border-bottom:1px solid" class="w-75 ms-3"><textarea class=" w-100 abhi" style="border: none; height: 30px;" placeholder="e.g. Milk, Bread, Fruit"></textarea> </div> 
+       <span class="ms-3 mt-2" style="font-size: 14px;">Add comma as separator</span><br>
+       <div class="w-100 mb-5"><button class="btn btn-outline-dark ms-3 rounded-pill" style="width: 200px;">Clear</button> <button class="btn btn-info ms-3 rounded-pill " style="width: 200px;">Search all</button></div>
+    </div>
+  </div>
+</div>
+    <div class="row" style="background-color: #0C5273;">
+      <div class="col-sm-10 mx-auto text-light pt-1 py-0">
+        <ul type="none" style="display: flex;">
+          <li class="fw-bold">Groceries</li>
+          <li class="ms-5 fw-bold">Home & lifestyle</li>
+          <li class="ms-3 fw-bold">Electronics</li>
+          <li class="ms-5 fw-bold">Fashion</li>
+          <li class="ms-5 fw-bold">Industrial & Professional Supplies</li>
+          <li class="ms-5 fw-bold">Precious Jwellery</li>
+          <li class="ms-5 fw-bold">Wellness</li>
+          <li class="ms-5 fw-bold">Local Shops</li>
+          <li class="ms-3 fw-bold">All categories</li>
+        </ul>
+      </div>
+    </div>
+    <div class="row mt-4">
+      <div class="col-sm-10 mx-auto">
+        <section class="splide" aria-label="Splide Basic HTML Example">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide px-2"><img src="img/splide1.webp" class="img-fluid rounded-3" alt=""></li>
+              <li class="splide__slide px-2"><img src="img/splide2.webp" class="img-fluid rounded-3" alt=""></li>
+              <li class="splide__slide px-2"><img src="img/splide3.webp" class="img-fluid rounded-3" alt=""></li>
+              <li class="splide__slide px-2"><img src="img/splide4.webp" class="img-fluid rounded-3" alt=""></li>
+              <li class="splide__slide px-2"><img src="img/splide5.webp" class="img-fluid rounded-3" alt=""></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div class="row mt-5">
+      <div class="col-sm-10 mx-auto">
+        <div class=" px-2"><img src="img/hero.webp" class="img-fluid rounded-3" alt=""></div>
+      </div>
+    </div>
+    <div class="row mt-5">
+      <div class="col-sm-10 mx-auto">
+        <section class="splide splide2" aria-label="Splide Basic HTML Example">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide px-2"><img src="img/sl2.webp" class="img-fluid rounded-3" alt=""></li>
+              <li class="splide__slide px-2"><img src="img/sl3.webp" class="img-fluid rounded-3" alt=""></li>
+              <li class="splide__slide px-2"><img src="img/sl4.webp" class="img-fluid rounded-3" alt=""></li>
+              <li class="splide__slide px-2"><img src="img/sl5.webp" class="img-fluid rounded-3" alt=""></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div class="row mt-5">
+
+      <div class="col-sm-10 mx-auto">
+        <div class="row">
+          <h3 class="fw-bold">Trending Deals</h3>
+          <div class="col-sm-2"><img src="img/deals1.webp" class="img-fluid" alt=""></div>
+          <div class="col-sm-2"><img src="img/deals2.webp" class="img-fluid" alt=""></div>
+          <div class="col-sm-2"><img src="img/deals3.webp" class="img-fluid" alt=""></div>
+          <div class="col-sm-2"><img src="img/deals4.webp" class="img-fluid" alt=""></div>
+          <div class="col-sm-2"><img src="img/deals5.webp" class="img-fluid" alt=""></div>
+          <div class="col-sm-2"><img src="img/deals6.webp" class="img-fluid" alt=""></div>
+        </div>
+      </div>
+    </div>
+    <div class="row mt-5">
+      <div class="col-sm-10 mx-auto">
+        <img src="img/c.webp" class="img-fluid rounded-4 " alt="">
+      </div>
+    </div>
+    <div class="row mt-5 py-5" style="background-color: #ddf8ff;">
+      <div class="col-sm-10 mx-auto">
+        <section class="splide splide3" aria-label="Splide Basic HTML Example">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i1.webp" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i2.webp" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i3.webp" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i4.jpg" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i5.webp" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i6.jpg" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div class="row mt-5 py-5" style="background-color: #ddf8ff;">
+      <div class="col-sm-10 mx-auto">
+        <section class="splide splide4" aria-label="Splide Basic HTML Example">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i1.webp" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i2.webp" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i3.webp" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i4.jpg" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i5.webp" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+              <li class="splide__slide px-2">
+                <div class="card pb-3">
+                  <img src="img/i6.jpg" class="card-img-top img-fluid p-3" alt="...">
+                  <p class="fw-bold ms-3" style="font-size: 14px;" >The Brooklyn creamery vanilla cookies... </p>
+                  <p class="fw-bold ms-3" style="font-size: 14px;">&#8377; 225.00; <br> <del class="text-secondary">&#8377; 280.00</del> <span class="bg-success ms-2 text-light px-2">19% off</span></p>
+                  <a href="#" class="btn btn-outline-primary w-75 ms-4" style="border-radius:25px 25px 25px 25px">Go somewhere</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div class="row mt-5">
+      <div class="col-sm-10 mx-auto">
+        <img src="img/con.webp" class="img-fluid" alt="">
+      </div>
+    </div>
+    <div class="row mt-5">
+      <div class="col-sm-10 mx-auto">
+        <img src="img/cares.webp" class="img-fluid" alt="">
+      </div>
+    </div>
+    <div class="row mt-4 py-5" style=" background-color:  #f5f5f5f0;">
+      <div class="col-sm-10 mx-auto border-bottom">
+        <div class="row">
+          <div class="col-sm-9">
+            <div class="row">
+              <div class="col-sm-3">
+                <h5>All categories</h5>
+                <p class="text-secondary fw-semibold mt-4">Grocery <br><br> Electronics <br><br> Fashion <br><br> Home & Lifestyle <br><br> Premium Fruits <br><br> Books <br><br> Furniture</p>
+              </div>
+              <div class="col-sm-3"><h5>Popular categories</h5>
+                <p class="text-secondary fw-semibold mt-4">Grocery <br><br> Electronics <br><br> Fashion <br><br> Home & Lifestyle <br><br> Premium Fruits <br><br> Books <br><br> Furniture</p></div>
+              <div class="col-sm-3"><h5>Customer account</h5>
+                <p class="text-secondary fw-semibold mt-4">Grocery <br><br> Electronics <br><br> Fashion <br><br> Home & Lifestyle <br><br> Premium Fruits <br><br> Books <br><br> Furniture</p></div>
+              <div class="col-sm-3"><h5>Help & Support</h5>
+                <p class="text-secondary fw-semibold mt-4">Grocery <br><br> Electronics <br><br> Fashion <br><br> Home & Lifestyle <br><br> Premium Fruits <br><br> Books <br><br> Furniture</p></div>
+            </div>
+          </div>
+          <div class="col-sm-3">
+            <h3 class="fw-bold">Contact US</h3>
+            <p class="fw-semibold text-secondary">WhatsApp us: 70003 70003 <br>
+              Call us: 1800 890 1222 <br>
+              8:00 AM to 8:00 PM, 365 days <br><br>
+              Should you encounter any bugs, glitches, lack of functionality, delayed deliveries, billing errors or other problems on the website.</p>
+              <h3 class="fw-bold">Download the app</h3>
+              <div class="row mt-3">
+                <div class="col-sm-6">
+                  <img src="img/play.svg" class="img-fluid" alt="">
+                </div>
+                <div class="col-sm-6">
+                  <img src="img/app.svg" class="img-fluid" alt="">
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-3">
+        <div class="col-sm-10 mx-auto">
+          <div class="row">
+            <div class="col-sm-6">
+              <img src="img/marticon.svg" alt="">
+              <span>© 2025 All rights reserved. Reliance Retail Ltd</span>
+            </div>
+            <div class="col-sm-6">
+              <span style="font-size: 14px;">Best viewed on Microsoft Edge 81+, Mozilla Firefox 75+, Safari 5.1.5+, Google Chrome 80+</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.js"></script>
+  <script src="js/splide.min.js"></script>
+  <script>
+    var splide = new Splide('.splide', {
+      type: 'loop',
+      perPage: 3,
+      perMove: 1,
+    });
+
+    splide.mount();
+    var splide2 = new Splide('.splide2', {
+      type: 'loop',
+      perPage: 3,
+      perMove: 1,
+    });
+
+    splide2.mount();
+    var splide3 = new Splide('.splide3', {
+      type: 'loop',
+      perPage: 6,
+      perMove: 1,
+    });
+
+    splide3.mount();
+    var splide4 = new Splide('.splide4', {
+      type: 'loop',
+      perPage: 6,
+      perMove: 1,
+    });
+
+    splide4.mount();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+.h:hover{
+    background-color: #0C5273;
+    border-radius: 25px;
+}
+input::placeholder{
+    color: white;
+    font-weight: 700;
+}
+.abh{
+    width: 500px;
+    margin-left: 700px;
+    margin-top: 50px;
+}
+.abh::placeholder{
+    color: black;
+    font-weight: 700;
+}
